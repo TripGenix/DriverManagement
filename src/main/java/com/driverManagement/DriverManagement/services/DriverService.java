@@ -6,6 +6,7 @@ import com.driverManagement.DriverManagement.Dto.DriverUpdateDto;
 import com.driverManagement.DriverManagement.models.Driver;
 import com.driverManagement.DriverManagement.repository.DriverRepository;
 import org.modelmapper.ModelMapper;
+import org.modelmapper.TypeToken;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -51,10 +52,9 @@ public class DriverService {
     }
 
     public List<DriverResponseDto> getAllDrivers() {
-        return driverRepository.findAll()
-                .stream()
-                .map(driver -> modelMapper.map(driver, DriverResponseDto.class))
-                .collect(Collectors.toList());
+        List<Driver> drivers = driverRepository.getAllDrivers();
+        return modelMapper.map(drivers, new TypeToken<List<DriverResponseDto>>() {}.getType());
+
     }
 
     public void deleteDriver(int driverId) {

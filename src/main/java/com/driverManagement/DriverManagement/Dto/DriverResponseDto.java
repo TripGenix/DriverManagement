@@ -35,7 +35,7 @@ public class DriverResponseDto {
 
     private String postalCode;
 
-    private String licenseImageUrl;
+    private String licensePdfUrl;
 
     private int isApproved;
 
@@ -46,4 +46,7 @@ public class DriverResponseDto {
     private LocalDateTime createdAt;
 
     private Boolean isDelete;
+
+    private String nicNumber;
+
 }

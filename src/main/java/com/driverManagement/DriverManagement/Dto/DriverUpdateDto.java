@@ -40,4 +40,6 @@ public class DriverUpdateDto {
     private String status;
 
     private String driverImage;
+
+    private String nicNumber;
 }

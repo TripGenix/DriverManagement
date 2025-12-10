@@ -34,6 +34,9 @@ public class DriverSaveDto {
 
     private String licensePdfUrl;
 
+    private String nicNumber;
+
+
     private int isApproved;
 
     private String status;

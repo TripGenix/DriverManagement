@@ -72,4 +72,7 @@ public class Driver {
 
     @Column(name = "is_delete")
     private Boolean isDelete = false;
+
+    @Column(name = "nic_number")
+    private String nicNumber;
 }
